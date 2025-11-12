@@ -1,11 +1,11 @@
 users[10]{first_name,last_name,email,address,role}:
   Ranjeet,Kumar,ranjeet.kumar@example.com,"Bangalore, India",Developer
   Manjunath,Subra,amit.sharma@example.com,"Pune, India",Tester
-  Neha,Singh,neha.singh@example.com,"Delhi, India",Project Manager
-  Vikas,Gupta,vikas.gupta@example.com,"Hyderabad, India",DevOps Engineer
-  Priya,Mehta,priya.mehta@example.com,"Mumbai, India",UI/UX Designer
-  Ankit,Verma,ankit.verma@example.com,"Chennai, India",Backend Engineer
-  Sneha,Patil,sneha.patil@example.com,"Nagpur, India",Business Analyst
-  Rohit,Yadav,rohit.yadav@example.com,"Lucknow, India",Full Stack Developer
-  Kiran,Nair,kiran.nair@example.com,"Kochi, India",System Architect
-  Meena,Joshi,meena.joshi@example.com,"Jaipur, India",QA Lead
+  Neha,Singh,neha.singh@example.com,"Delhi, India",Manager
+  Vikas,Gupta,vikas.gupta@example.com,"Hyderabad, India",Developer
+  Priya,Mehta,priya.mehta@example.com,"Mumbai, India",Tester
+  Ankit,Verma,ankit.verma@example.com,"Chennai, India",Manager
+  Sneha,Patil,sneha.patil@example.com,"Nagpur, India",Tester
+  Rohit,Yadav,rohit.yadav@example.com,"Lucknow, India",Developer
+  Kiran,Nair,kiran.nair@example.com,"Kochi, India",Developer
+  Meena,Joshi,meena.joshi@example.com,"Jaipur, India",Developer
