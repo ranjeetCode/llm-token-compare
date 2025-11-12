@@ -1,0 +1,14 @@
+{
+  "users": [
+    { "first_name": "Ranjeet", "last_name": "Kumar", "email": "ranjeet.kumar@example.com", "address": "Bangalore, India", "role": "Developer" },
+    { "first_name": "Manjunath", "last_name": "Subra", "email": "amit.sharma@example.com", "address": "Pune, India", "role": "Tester" },
+    { "first_name": "Neha", "last_name": "Singh", "email": "neha.singh@example.com", "address": "Delhi, India", "role": "Manager" },
+    { "first_name": "Vikas", "last_name": "Gupta", "email": "vikas.gupta@example.com", "address": "Hyderabad, India", "role": "Developer" },
+    { "first_name": "Priya", "last_name": "Mehta", "email": "priya.mehta@example.com", "address": "Mumbai, India", "role": "Tester" },
+    { "first_name": "Ankit", "last_name": "Verma", "email": "ankit.verma@example.com", "address": "Chennai, India", "role": "Manager" },
+    { "first_name": "Sneha", "last_name": "Patil", "email": "sneha.patil@example.com", "address": "Nagpur, India", "role": "Tester" },
+    { "first_name": "Rohit", "last_name": "Yadav", "email": "rohit.yadav@example.com", "address": "Lucknow, India", "role": "Developer" },
+    { "first_name": "Kiran", "last_name": "Nair", "email": "kiran.nair@example.com", "address": "Kochi, India", "role": "Developer" },
+    { "first_name": "Meena", "last_name": "Joshi", "email": "meena.joshi@example.com", "address": "Jaipur, India", "role": "Developer" }
+  ]
+}
